@@ -1,0 +1,10 @@
+// Signature format: 6.0
+// - style=java
+package android.adservices {
+
+  public class AdServicesVersion {
+    field public static final int API_VERSION;
+  }
+
+}
+

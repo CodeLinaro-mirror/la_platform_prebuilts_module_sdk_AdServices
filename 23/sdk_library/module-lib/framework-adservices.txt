@@ -1,0 +1,10 @@
+// Signature format: 6.0
+// - style=java
+package android.adservices {
+
+  public class AdServicesFrameworkInitializer {
+    method public static void registerServiceWrappers();
+  }
+
+}
+
